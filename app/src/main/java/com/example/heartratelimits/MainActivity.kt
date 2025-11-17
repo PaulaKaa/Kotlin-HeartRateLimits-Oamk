@@ -1,6 +1,5 @@
 package com.example.heartratelimits
 
-import android.annotation.SuppressLint
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -50,10 +49,6 @@ fun HeartRateLimits(modifier: Modifier = Modifier) {
     val lower = if (age > 0) (220 - age) * 0.65f else 0.0f//Lower limit
 
     //Format results for lower and upper limits to use two digits
-    //val upperFormatted = String.format("%.2f", upper)
-    //---> Implicitly using the default locale is a common source of bugs: Use `String.format(Locale, ...)` instead
-
-
     val upperFormatted = String.format("%.2f", upper)
     val lowerFormatted = String.format("%.2f", lower)
 
